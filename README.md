@@ -18,6 +18,7 @@
 | [0136-single-number](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0349-intersection-of-two-arrays](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0682-baseball-game](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0724-find-pivot-index) |
 | [0905-sort-array-by-parity](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0905-sort-array-by-parity) |
@@ -38,6 +39,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0349-intersection-of-two-arrays](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0905-sort-array-by-parity](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0977-squares-of-a-sorted-array) |
 ## Math
@@ -52,6 +54,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0088-merge-sorted-array) |
+| [0349-intersection-of-two-arrays](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0905-sort-array-by-parity](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0977-squares-of-a-sorted-array) |
 ## Bit Manipulation
@@ -65,6 +68,7 @@
 | [0069-sqrtx](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0278-first-bad-version) |
+| [0349-intersection-of-two-arrays](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0374-guess-number-higher-or-lower) |
 ## Interactive
@@ -134,6 +138,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0001-two-sum) |
+| [0349-intersection-of-two-arrays](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0349-intersection-of-two-arrays) |
 ## Matrix
 |  |
 | ------- |
