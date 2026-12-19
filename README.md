@@ -108,6 +108,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0387-first-unique-character-in-a-string) |
 | [1108-defanging-an-ip-address](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/1108-defanging-an-ip-address) |
 ## String Matching
 |  |
@@ -139,9 +140,18 @@
 | ------- |
 | [0001-two-sum](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0001-two-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0349-intersection-of-two-arrays) |
+| [0387-first-unique-character-in-a-string](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0387-first-unique-character-in-a-string) |
 ## Matrix
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0054-spiral-matrix) |
 | [1672-richest-customer-wealth](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/1672-richest-customer-wealth) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
