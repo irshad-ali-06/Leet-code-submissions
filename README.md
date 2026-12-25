@@ -23,6 +23,7 @@
 | [0682-baseball-game](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0724-find-pivot-index) |
 | [0905-sort-array-by-parity](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0905-sort-array-by-parity) |
+| [0912-sort-an-array](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1470-shuffle-the-array](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/1470-shuffle-the-array) |
@@ -58,6 +59,7 @@
 | [0088-merge-sorted-array](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0088-merge-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0905-sort-array-by-parity](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0905-sort-array-by-parity) |
+| [0912-sort-an-array](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0977-squares-of-a-sorted-array) |
 ## Bit Manipulation
 |  |
@@ -91,6 +93,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0053-maximum-subarray) |
+| [0912-sort-an-array](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0912-sort-an-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -168,4 +171,24 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/irshad-ali-06/Leet-code-submissions/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
